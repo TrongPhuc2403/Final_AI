@@ -196,6 +196,54 @@ class ExperimentRunner:
         self._plot_min_conflicts_results(summary_rows)
         return summary_rows
 
+    def generate_solution_illustrations(self, n: int = 8, seed: int = 42) -> str:
+        """Render and save a visual chessboard illustration of N-Queens solutions."""
+        solvers = [
+            GlucoseSATSolver(),
+            StandardMinConflictsSolver(max_steps=5000, seed=seed),
+            MaxConflictMinConflictsSolver(max_steps=5000, seed=seed),
+        ]
+
+        fig, axes = plt.subplots(1, 3, figsize=(13.5, 4.6))
+        for ax, solver in zip(axes, solvers):
+            res = solver.solve(n)
+            board_grid = [[(r + c) % 2 for c in range(n)] for r in range(n)]
+            ax.imshow(board_grid, cmap="YlOrBr", vmin=-0.3, vmax=1.5)
+
+            if res.board is not None:
+                for col, row in enumerate(res.board.queens):
+                    ax.text(
+                        col,
+                        row,
+                        "Q",
+                        ha="center",
+                        va="center",
+                        fontsize=16,
+                        fontweight="bold",
+                        color="#1a1a1a",
+                    )
+
+            subtitle = (
+                f"Clauses: {res.num_clauses}"
+                if res.num_clauses > 0
+                else f"Steps: {res.steps}"
+            )
+            ax.set_title(
+                f"{res.algorithm}\n({subtitle}, {res.elapsed_time * 1000:.3f} ms)",
+                fontsize=10,
+            )
+            ax.set_xticks(range(n))
+            ax.set_yticks(range(n))
+            ax.set_xlabel("Column")
+            ax.set_ylabel("Row")
+
+        fig.suptitle(f"N-Queens Solution Illustration (N = {n})", fontsize=13, fontweight="bold")
+        fig.tight_layout()
+        out_path = os.path.join(self.output_dir, f"solution_n{n}.png")
+        fig.savefig(out_path, dpi=150)
+        plt.close(fig)
+        return out_path
+
     def _plot_sat_results(self, rows: List[SATExperimentRow]) -> None:
         ns = [r.n for r in rows]
         clauses = [r.num_clauses for r in rows]

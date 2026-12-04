@@ -75,6 +75,7 @@ def main() -> None:
         runner = ExperimentRunner(output_dir=os.path.join(TASK1_DIR, "results"))
         runner.run_sat_experiments()
         runner.run_min_conflicts_experiments()
+        runner.generate_solution_illustrations(n=8, seed=args.seed)
     else:
         run_demo(n=args.n, seed=args.seed, max_steps=args.max_steps)
 
