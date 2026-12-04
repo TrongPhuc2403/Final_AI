@@ -1,0 +1,15 @@
+N,Algorithm,Trials,SuccessCount,SuccessRatePct,AvgSteps,MedianSteps,AvgTimeMs
+8,Standard Min-Conflicts,20,18,90.00,44.17,26.5,0.1067
+8,Max-Conflict + Tabu Min-Conflicts,20,18,90.00,25.56,13.5,0.0810
+16,Standard Min-Conflicts,20,20,100.00,100.35,74.0,0.3847
+16,Max-Conflict + Tabu Min-Conflicts,20,19,95.00,39.16,35.0,0.1841
+32,Standard Min-Conflicts,20,20,100.00,103.00,99.0,0.7233
+32,Max-Conflict + Tabu Min-Conflicts,20,20,100.00,60.10,47.0,0.4971
+50,Standard Min-Conflicts,20,20,100.00,112.90,110.0,1.1278
+50,Max-Conflict + Tabu Min-Conflicts,20,20,100.00,71.40,69.5,0.8424
+100,Standard Min-Conflicts,20,20,100.00,137.35,119.5,2.5478
+100,Max-Conflict + Tabu Min-Conflicts,20,20,100.00,105.50,101.5,2.3167
+150,Standard Min-Conflicts,20,20,100.00,190.90,178.0,5.5220
+150,Max-Conflict + Tabu Min-Conflicts,20,20,100.00,128.80,126.5,4.3904
+200,Standard Min-Conflicts,20,20,100.00,202.75,195.5,8.0211
+200,Max-Conflict + Tabu Min-Conflicts,20,20,100.00,162.25,158.5,7.9644
