@@ -1,0 +1,7 @@
+; auto-generated Kakuro (6x6), seed=1. Format: see models.py
+# # 15\ 24\ # #
+# 10\11 . . # #
+\11 . . . # #
+\18 . . . 13\ #
+# # \14 . . #
+# # \8 . . #

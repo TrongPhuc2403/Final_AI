@@ -1,0 +1,5 @@
+Size,Boards,Solved,ValidSolutions,MedianTimeMs,MaxTimeMs,MedianNodes,MaxNodes
+6x6,20,20,20,7.69,29.84,16.5,19
+8x8,20,20,20,56.94,565.76,26.0,38
+10x10,20,20,20,111.42,2836.12,48.5,3132
+12x12,20,20,20,118.11,519.77,66.0,209
