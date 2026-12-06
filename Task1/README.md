@@ -65,18 +65,18 @@ Run with `python main.py --experiment`. Results are saved in [`results/sat_resul
 
 | $N$ | Variables ($N^2$) | CNF Clauses | Encode Time (ms) | Glucose3 Solve Time (ms) | Total Time (ms) | Valid |
 |---:|---:|---:|---:|---:|---:|:---:|
-| 4 | 16 | 80 | 0.036 | 0.017 | 0.117 | True |
-| 6 | 36 | 296 | 0.050 | 0.071 | 0.211 | True |
-| 8 | 64 | 736 | 0.093 | 0.034 | 0.303 | True |
-| 10 | 100 | 1,480 | 0.159 | 0.134 | 0.642 | True |
-| 12 | 144 | 2,608 | 0.302 | 0.067 | 0.913 | True |
-| 16 | 256 | 6,336 | 0.570 | 0.990 | 2.817 | True |
-| 20 | 400 | 12,560 | 1.094 | 3.940 | 7.423 | True |
-| 25 | 625 | 24,825 | 2.031 | 5.026 | 11.972 | True |
-| 30 | 900 | 43,240 | 3.755 | 6.642 | 18.601 | True |
-| 40 | 1,600 | 103,520 | 22.083 | 4.122 | 45.115 | True |
-| 50 | 2,500 | 203,400 | 20.708 | 217.473 | 275.565 | True |
-| 60 | 3,600 | 352,880 | 64.663 | 33.786 | 165.397 | True |
+| 4 | 16 | 80 | 0.084 | 0.034 | 0.251 | True |
+| 6 | 36 | 296 | 0.087 | 0.087 | 0.311 | True |
+| 8 | 64 | 736 | 0.132 | 0.043 | 0.424 | True |
+| 10 | 100 | 1,480 | 0.407 | 0.154 | 0.979 | True |
+| 12 | 144 | 2,608 | 0.642 | 0.090 | 1.676 | True |
+| 16 | 256 | 6,336 | 2.806 | 1.612 | 6.058 | True |
+| 20 | 400 | 12,560 | 1.823 | 5.688 | 11.912 | True |
+| 25 | 625 | 24,825 | 3.251 | 7.429 | 17.614 | True |
+| 30 | 900 | 43,240 | 6.076 | 9.189 | 27.720 | True |
+| 40 | 1,600 | 103,520 | 38.859 | 5.390 | 75.086 | True |
+| 50 | 2,500 | 203,400 | 29.288 | 268.600 | 352.002 | True |
+| 60 | 3,600 | 352,880 | 83.537 | 42.046 | 202.495 | True |
 
 ---
 
@@ -94,15 +94,17 @@ Run with `python main.py --experiment`. Results are saved in [`results/sat_resul
 ### 4.3. Experimental Comparison (20 paired trials per $N$, `max_steps=5000`)
 Results saved in [`results/min_conflicts_results.csv`](results/min_conflicts_results.csv) and [`results/min_conflicts_comparison.png`](results/min_conflicts_comparison.png):
 
-| $N$ | Standard Avg Steps | Proposed Avg Steps | Step Reduction | Standard Avg Time (ms) | Proposed Avg Time (ms) |
-|---:|---:|---:|---:|---:|---:|
-| 8 | 44.17 | 25.56 | -42.1% | 0.107 | 0.081 |
-| 16 | 100.35 | 39.16 | -61.0% | 0.385 | 0.184 |
-| 32 | 103.00 | 60.10 | -41.7% | 0.723 | 0.497 |
-| 50 | 112.90 | 71.40 | -36.8% | 1.128 | 0.842 |
-| 100 | 137.35 | 105.50 | -23.2% | 2.548 | 2.317 |
-| 150 | 190.90 | 128.80 | -32.5% | 5.522 | 4.390 |
-| 200 | 202.75 | 162.25 | -20.0% | 8.021 | 7.964 |
+| $N$ | Standard Success | Proposed Success | Standard Avg Steps | Proposed Avg Steps | Step Reduction | Standard Avg Time (ms) | Proposed Avg Time (ms) |
+|---:|---:|---:|---:|---:|---:|---:|---:|
+| 8 | 90.0% | 90.0% | 44.17 | 25.56 | 42.1% | 0.156 | 0.105 |
+| 16 | 100.0% | 95.0% | 100.35 | 39.16 | 61.0% | 0.491 | 0.241 |
+| 32 | 100.0% | 100.0% | 103.00 | 60.10 | 41.7% | 0.859 | 0.615 |
+| 50 | 100.0% | 100.0% | 112.90 | 71.40 | 36.8% | 1.485 | 1.151 |
+| 100 | 100.0% | 100.0% | 137.35 | 105.50 | 23.2% | 3.448 | 3.156 |
+| 150 | 100.0% | 100.0% | 190.90 | 128.80 | 32.5% | 6.587 | 5.410 |
+| 200 | 100.0% | 100.0% | 202.75 | 162.25 | 20.0% | 10.126 | 10.392 |
+
+Step and runtime averages are calculated over successful trials; success rates are shown separately. The proposed heuristic reduced average steps in every tested configuration. It was faster for $N=8$ through $N=150$, and slightly slower at $N=200$ in this run.
 
 ---
 

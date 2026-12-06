@@ -1,0 +1,26 @@
+Puzzle,Cells,Runs,Config,Solved,TimedOut,Nodes,Backtracks,Revisions,Prunings,TimeMs
+hard_12x12,71,39,Backtracking (plain),False,True,11718495,11718495,0,0,20000.4
+hard_12x12,71,39,BT + Forward Checking + MRV,True,False,107221,107150,0,564813,834.3
+hard_12x12,71,39,BT + AC (GAC),True,False,321,250,4064,3634,252.59
+hard_12x12,71,39,BT + AC + MRV,True,False,73,2,707,607,241.05
+hard_12x12,71,39,BT + AC + MRV/Degree + LCV,True,False,71,0,672,519,239.96
+hard_15x15,86,54,Backtracking (plain),False,True,11108223,11108223,0,0,20000.28
+hard_15x15,86,54,BT + Forward Checking + MRV,True,False,242,156,0,1286,2.89
+hard_15x15,86,54,BT + AC (GAC),True,False,108,22,915,912,553.45
+hard_15x15,86,54,BT + AC + MRV,False,True,14085,14085,234795,190565,20195.55
+hard_15x15,86,54,BT + AC + MRV/Degree + LCV,True,False,88,2,830,704,654.48
+official_9x9,48,26,Backtracking (plain),False,True,14077593,14077593,0,0,20000.19
+official_9x9,48,26,BT + Forward Checking + MRV,True,False,115,67,0,468,1.45
+official_9x9,48,26,BT + AC (GAC),True,False,49,1,370,407,198.33
+official_9x9,48,26,BT + AC + MRV,True,False,48,0,373,379,196.27
+official_9x9,48,26,BT + AC + MRV/Degree + LCV,True,False,48,0,374,379,195.43
+sample_6x6,12,9,Backtracking (plain),True,False,170,158,0,0,0.25
+sample_6x6,12,9,BT + Forward Checking + MRV,True,False,13,1,0,73,0.28
+sample_6x6,12,9,BT + AC (GAC),True,False,12,0,86,83,1.75
+sample_6x6,12,9,BT + AC + MRV,True,False,12,0,91,86,1.57
+sample_6x6,12,9,BT + AC + MRV/Degree + LCV,True,False,12,0,93,88,2.94
+sample_9x9,39,28,Backtracking (plain),True,False,84275,84236,0,0,117.88
+sample_9x9,39,28,BT + Forward Checking + MRV,True,False,85,46,0,441,0.8
+sample_9x9,39,28,BT + AC (GAC),True,False,39,0,282,282,9.46
+sample_9x9,39,28,BT + AC + MRV,True,False,39,0,285,288,12.19
+sample_9x9,39,28,BT + AC + MRV/Degree + LCV,True,False,39,0,284,280,11.48

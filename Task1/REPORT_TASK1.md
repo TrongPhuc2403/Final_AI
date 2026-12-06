@@ -57,18 +57,18 @@ Thử nghiệm với $N$ tăng dần từ $4$ đến $60$:
 
 | $N$ | Số biến ($N^2$) | Số mệnh đề CNF | Thời gian mã hóa (ms) | Thời gian giải Glucose3 (ms) | Tổng thời gian (ms) | Hợp lệ |
 |---:|---:|---:|---:|---:|---:|:---:|
-| 4 | 16 | 80 | 0.029 | 0.014 | 0.097 | True |
-| 6 | 36 | 296 | 0.048 | 0.070 | 0.201 | True |
-| 8 | 64 | 736 | 0.087 | 0.033 | 0.286 | True |
-| 10 | 100 | 1,480 | 0.153 | 0.117 | 0.581 | True |
-| 12 | 144 | 2,608 | 0.279 | 0.066 | 0.858 | True |
-| 16 | 256 | 6,336 | 0.581 | 0.976 | 2.796 | True |
-| 20 | 400 | 12,560 | 1.021 | 3.770 | 7.104 | True |
-| 25 | 625 | 24,825 | 1.923 | 4.796 | 11.143 | True |
-| 30 | 900 | 43,240 | 3.406 | 6.295 | 17.238 | True |
-| 40 | 1,600 | 103,520 | 19.112 | 3.798 | 41.188 | True |
-| 50 | 2,500 | 203,400 | 21.162 | 212.393 | 269.726 | True |
-| 60 | 3,600 | 352,880 | 69.067 | 33.761 | 167.294 | True |
+| 4 | 16 | 80 | 0.084 | 0.034 | 0.251 | True |
+| 6 | 36 | 296 | 0.087 | 0.087 | 0.311 | True |
+| 8 | 64 | 736 | 0.132 | 0.043 | 0.424 | True |
+| 10 | 100 | 1,480 | 0.407 | 0.154 | 0.979 | True |
+| 12 | 144 | 2,608 | 0.642 | 0.090 | 1.676 | True |
+| 16 | 256 | 6,336 | 2.806 | 1.612 | 6.058 | True |
+| 20 | 400 | 12,560 | 1.823 | 5.688 | 11.912 | True |
+| 25 | 625 | 24,825 | 3.251 | 7.429 | 17.614 | True |
+| 30 | 900 | 43,240 | 6.076 | 9.189 | 27.720 | True |
+| 40 | 1,600 | 103,520 | 38.859 | 5.390 | 75.086 | True |
+| 50 | 2,500 | 203,400 | 29.288 | 268.600 | 352.002 | True |
+| 60 | 3,600 | 352,880 | 83.537 | 42.046 | 202.495 | True |
 
 ![Biểu đồ hiệu năng Glucose3](results/sat_performance.png)
 
@@ -93,20 +93,20 @@ Thay vì chọn ngẫu nhiên đều một cột đang xung đột:
 
 | $N$ | Thuật toán | Tỉ lệ thành công | Số bước TB | Trung vị bước | Thời gian TB (ms) |
 |---:|---|---:|---:|---:|---:|
-| 8 | Standard Min-Conflicts | 90.0% | 44.17 | 26.5 | 0.112 |
-| 8 | Max-Conflict + Tabu (Đề xuất) | 90.0% | 25.56 | 13.5 | 0.078 |
-| 16 | Standard Min-Conflicts | 100.0% | 100.35 | 74.0 | 0.369 |
-| 16 | Max-Conflict + Tabu (Đề xuất) | 95.0% | 39.16 | 35.0 | 0.177 |
-| 32 | Standard Min-Conflicts | 100.0% | 103.00 | 99.0 | 0.665 |
-| 32 | Max-Conflict + Tabu (Đề xuất) | 100.0% | 60.10 | 47.0 | 0.465 |
-| 50 | Standard Min-Conflicts | 100.0% | 112.90 | 110.0 | 1.074 |
-| 50 | Max-Conflict + Tabu (Đề xuất) | 100.0% | 71.40 | 69.5 | 0.806 |
-| 100 | Standard Min-Conflicts | 100.0% | 137.35 | 119.5 | 2.509 |
-| 100 | Max-Conflict + Tabu (Đề xuất) | 100.0% | 105.50 | 101.5 | 2.382 |
-| 150 | Standard Min-Conflicts | 100.0% | 190.90 | 178.0 | 5.358 |
-| 150 | Max-Conflict + Tabu (Đề xuất) | 100.0% | 128.80 | 126.5 | 4.252 |
-| 200 | Standard Min-Conflicts | 100.0% | 202.75 | 195.5 | 7.575 |
-| 200 | Max-Conflict + Tabu (Đề xuất) | 100.0% | 162.25 | 158.5 | 7.813 |
+| 8 | Standard Min-Conflicts | 90.0% | 44.17 | 26.5 | 0.156 |
+| 8 | Max-Conflict + Tabu (Đề xuất) | 90.0% | 25.56 | 13.5 | 0.105 |
+| 16 | Standard Min-Conflicts | 100.0% | 100.35 | 74.0 | 0.491 |
+| 16 | Max-Conflict + Tabu (Đề xuất) | 95.0% | 39.16 | 35.0 | 0.241 |
+| 32 | Standard Min-Conflicts | 100.0% | 103.00 | 99.0 | 0.859 |
+| 32 | Max-Conflict + Tabu (Đề xuất) | 100.0% | 60.10 | 47.0 | 0.615 |
+| 50 | Standard Min-Conflicts | 100.0% | 112.90 | 110.0 | 1.485 |
+| 50 | Max-Conflict + Tabu (Đề xuất) | 100.0% | 71.40 | 69.5 | 1.151 |
+| 100 | Standard Min-Conflicts | 100.0% | 137.35 | 119.5 | 3.448 |
+| 100 | Max-Conflict + Tabu (Đề xuất) | 100.0% | 105.50 | 101.5 | 3.156 |
+| 150 | Standard Min-Conflicts | 100.0% | 190.90 | 178.0 | 6.587 |
+| 150 | Max-Conflict + Tabu (Đề xuất) | 100.0% | 128.80 | 126.5 | 5.410 |
+| 200 | Standard Min-Conflicts | 100.0% | 202.75 | 195.5 | 10.126 |
+| 200 | Max-Conflict + Tabu (Đề xuất) | 100.0% | 162.25 | 158.5 | 10.392 |
 
 ![So sánh Standard vs Max-Conflict + Tabu Min-Conflicts](results/min_conflicts_comparison.png)
 

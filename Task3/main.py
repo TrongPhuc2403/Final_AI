@@ -1,6 +1,7 @@
 """CLI for Task 3 (Kakuro CSP).
 
-  python Task3/main.py puzzles/sample_9x9.txt            # solve + print
+# From the Final_AI repository root:
+  python Task3/main.py Task3/puzzles/sample_9x9.txt       # solve + print
   python Task3/main.py --experiment                       # compare configurations -> results/
   python Task3/main.py --gui [puzzle.txt]                 # visualisation (needs pygame)
 """

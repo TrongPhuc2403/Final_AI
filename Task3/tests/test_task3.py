@@ -31,6 +31,19 @@ class TestKakuro(unittest.TestCase):
             sol, _ = KakuroSolver(p, **CONFIGS["BT + AC + MRV/Degree + LCV"]).solve()
             self.assertTrue(sol is not None and p.is_solution(sol), f)
 
+    def test_official_pdf_challenge(self):
+        path = os.path.join(D, "puzzles", "official_9x9.txt")
+        p = KakuroPuzzle.from_file(path)
+        self.assertEqual((p.rows, p.cols), (9, 9))
+        self.assertEqual(len(p.variables), 48)
+        self.assertEqual(len(p.runs), 26)
+        sol, stats = KakuroSolver(
+            p, time_limit=20, **CONFIGS["BT + AC + MRV/Degree + LCV"]
+        ).solve()
+        self.assertIsNotNone(sol)
+        self.assertTrue(p.is_solution(sol))
+        self.assertTrue(stats.solved)
+
     def test_unsolvable(self):
         p = KakuroPuzzle.from_text("# 3\\ #\n\\17 . .\n")   # col1 forces 3, but 2 cells summing to 17 need 8/9
         sol, st = KakuroSolver(p).solve()
