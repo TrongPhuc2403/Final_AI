@@ -1,0 +1,13 @@
+p1,p2,depth,steps,p1_tank_hp,p1_base_hp,p2_tank_hp,p2_base_hp,winner
+Minimax,Alpha-Beta,3,60,6,9,6,9,Draw
+Minimax,Heuristic Minimax,3,38,0,9,1,9,Heuristic Minimax
+Minimax,Heuristic Alpha-Beta,3,38,0,9,1,9,Heuristic Alpha-Beta
+Alpha-Beta,Minimax,3,60,6,9,6,9,Draw
+Alpha-Beta,Heuristic Minimax,3,38,0,9,1,9,Heuristic Minimax
+Alpha-Beta,Heuristic Alpha-Beta,3,38,0,9,1,9,Heuristic Alpha-Beta
+Heuristic Minimax,Minimax,3,39,1,9,0,9,Heuristic Minimax
+Heuristic Minimax,Alpha-Beta,3,39,1,9,0,9,Heuristic Minimax
+Heuristic Minimax,Heuristic Alpha-Beta,3,60,6,9,6,8,Heuristic Minimax
+Heuristic Alpha-Beta,Minimax,3,39,1,9,0,9,Heuristic Alpha-Beta
+Heuristic Alpha-Beta,Alpha-Beta,3,39,1,9,0,9,Heuristic Alpha-Beta
+Heuristic Alpha-Beta,Heuristic Minimax,3,45,6,4,6,0,Heuristic Alpha-Beta
