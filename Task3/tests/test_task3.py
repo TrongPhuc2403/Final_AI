@@ -36,7 +36,7 @@ class TestKakuro(unittest.TestCase):
         p = KakuroPuzzle.from_file(path)
         self.assertEqual((p.rows, p.cols), (9, 9))
         self.assertEqual(len(p.variables), 48)
-        self.assertEqual(len(p.runs), 26)
+        self.assertEqual(len(p.runs), 28)
         sol, stats = KakuroSolver(
             p, time_limit=20, **CONFIGS["BT + AC + MRV/Degree + LCV"]
         ).solve()

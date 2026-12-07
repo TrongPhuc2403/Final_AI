@@ -1,3 +1,9 @@
-python-sat
+# Task 1: PySAT solver (Glucose3). PySAT publishes rolling development releases;
+# >=1.8.dev1 avoids the unavailable >=1.8.0 version constraint.
+python-sat>=1.8.dev1
+
+# Task 1/2/3: experiment charts
 matplotlib>=3.7.0
-pygame
+
+# Task 2/3: PyGame user interfaces
+pygame>=2.5.0
